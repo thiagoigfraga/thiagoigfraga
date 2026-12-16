@@ -10,6 +10,7 @@ Based in Brazil (UTC−3), working remotely with clients in the US and Europe. E
 - **Payment & API integrations** — payment gateways, maps/geocoding, address and third-party services
 - **React front-ends** when a project needs a richer client-side experience
 - **Business-first development** — I dig into requirements, surface gaps early and document decisions, so fewer surprises reach production
+- **QA & process automation** — Selenium/Python and Playwright, keyword-driven frameworks for enterprise platforms
 - **AI-assisted workflow** — spec-driven development with Claude Code, with human review on every change
 
 ## Experience
@@ -22,8 +23,10 @@ Shipped and maintained Laravel/Livewire applications for clients: reusable react
 
 ## Featured work
 
-- **[Active Reading Protocol for ADHD/AuDHD](https://github.com/thiagoigfraga/active-reading-adhd-audhd)** — a Claude Code skill that turns dense texts into guided study sessions with recall checks and Anki flashcards. Featured in a curated list of Claude Code skills for students.
-- **[Personal website & blog](https://thiagoigfraga.up.railway.app/en)** — built with Laravel, Livewire and Tailwind CSS; where I write about development and what I'm learning.
+- **Payment, GPS & API services (Tagee Tech)** — built the service layer behind healthcare and transport/delivery platforms: Asaas/Pagar.me payments with Pix and boleto, webhook verification, GPS and real-time map rendering with live location. [Case study](CASE-STUDIES.md#1-payment-gps-and-api-services-for-health--delivery-platforms-tagee-tech)
+- **Process automation in Salesforce, Ariba & SAP (The Mosaic Company, via EloGroup)** — ten months of keyword-driven Selenium + Python automation for purchase, invoicing and sales document flows, tested screen by screen. Playwright is my current tool. [Case study](CASE-STUDIES.md#2-keyword-driven-process-automation-in-salesforce-ariba-and-sap-the-mosaic-company-via-elogroup)
+- **[Active Reading Protocol](https://github.com/thiagoigfraga/active-reading-adhd-audhd)** — a personal Claude Code skill I built and use, turning dense texts into guided study sessions with recall checks and Anki flashcards. An example of AI workflows designed with an explicit methodology.
+- **[Personal website & blog](https://thiagoigfraga.up.railway.app/en)** — built with Laravel, Livewire and Tailwind CSS.
 
 ## Stack
 
@@ -38,4 +41,4 @@ B.Sc. in Computer Science (UNICENTRO, Brazil), with a foundation in computationa
 - Portfolio: [thiagoigfraga.up.railway.app](https://thiagoigfraga.up.railway.app/en)
 - LinkedIn: [linkedin.com/in/thiagoigfraga](https://www.linkedin.com/in/thiagoigfraga)
 
-Open to freelance projects and remote contract work in Laravel/Livewire and full-stack web development.
+Open to part-time freelance and remote contract work (~10 h/week, weekends included) in Laravel/Livewire development and QA/process automation.
